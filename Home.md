@@ -22,37 +22,51 @@
 
 **Цель моделирования:** Выявление процессов для улучшения
 
-### 2. Функциональное моделирование процессов (IDEF0) [✋](https://github.com/stankin/design-part-2/wiki/LR-1)
+### 2. Функциональное моделирование процессов (IDEF0) 
 
-* A-0 (контекстная диаграмма)
+* Диаграмма А0
 
-![A-0](myrep\a-0.jpg)
+![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_1.png)
 
-* A0 (диаграмма верхнего уровня)
+* Диаграмма А1-А4
 
-![A0](myrep\a0.jpg)
+![A1-4](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_2.png)
 
-* A3 (декомпозиция процесса/процессов внутренней среды)
+* Диаграмма А11-А13
 
-![A3](myrep\a3.jpg)
+![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_3.png)
 
-...
+* Диаграмма А21-А22
 
-### 3. Функциональное моделирование программных и информационных средств (DFD) [✋](https://github.com/stankin/design-part-2/wiki/LR-2)
+![A21-22](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_4.png)
 
-**Конфигурация технических средств:** <рабочие станции, серверы, другое оборудование>
+* Диаграмма А31-А32
 
-**Конфигурация программных средств:** <одноуровневые, многоуровневые, встроенные, распределенные>
+![A31-32](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_5.png)
 
-**Допустимые виды хранилищ и их размещение:** <файлы, директории, репозитории, базы данных>
+* Диаграмма А41-А42
 
-* A31 Автоматизация процесса А31
+![A41-42](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_6.png)
 
-![A31](myrep\a31.jpg)
+* Диаграмма А51-А52
+![A51-52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_7.png)
 
-* A32 Автоматизация процесса А32
 
-![A32](myrep\a32.jpg)
+### 3. Функциональное моделирование программных и информационных средств (DFD)
+
+**Конфигурация технических средств:** ПК с операционной системой Unix для обслуживания сервера, сервер PostgreSQL.
+
+**Конфигурация программных средств:** Двухуровневая.
+
+**Допустимые виды хранилищ и их размещение:** БД - postgreSQL, использование внутреннего хранилища программа для промежуточного кеширования и пр.
+
+* A21 Автоматизация процесса А21
+
+![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_8.png)
+
+* A52 Автоматизация процесса А51
+
+![A52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH/Screenshot_9.png)
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
