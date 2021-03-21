@@ -28,7 +28,7 @@
 
 ![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_1.png)
 
-* Диаграмма А1-А4
+* Диаграмма А1-А5
 
 ![A1-4](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_2.png)
 
@@ -36,19 +36,19 @@
 
 ![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_3.png)
 
-* Диаграмма А21-А22
+* Диаграмма А21-А23
 
 ![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_4.png)
 
-* Диаграмма А31-А32
+* Диаграмма А31-А33
 
 ![A31-33](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_5.png)
 
-* Диаграмма А41-А42
+* Диаграмма А41-А43
 
 ![A41-43](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_6.png)
 
-* Диаграмма А51-А52
+* Диаграмма А51-А53
 ![A51-53](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_7.png)
 
 
@@ -60,7 +60,7 @@
 
 **Допустимые виды хранилищ и их размещение:** БД - postgreSQL, использование внутреннего хранилища программа для промежуточного кеширования и пр.
 
-* A22 Автоматизация процесса А21
+* A22 Автоматизация процесса А22
 
 ![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_8.png)
 
