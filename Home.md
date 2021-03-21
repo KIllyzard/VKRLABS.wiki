@@ -38,18 +38,18 @@
 
 * Диаграмма А21-А22
 
-![A21-22](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_4.png)
+![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_4.png)
 
 * Диаграмма А31-А32
 
-![A31-32](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_5.png)
+![A31-33](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_5.png)
 
 * Диаграмма А41-А42
 
-![A41-42](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_6.png)
+![A41-43](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_6.png)
 
 * Диаграмма А51-А52
-![A51-52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_7.png)
+![A51-53](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_7.png)
 
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD)
@@ -60,7 +60,7 @@
 
 **Допустимые виды хранилищ и их размещение:** БД - postgreSQL, использование внутреннего хранилища программа для промежуточного кеширования и пр.
 
-* A21 Автоматизация процесса А21
+* A22 Автоматизация процесса А21
 
 ![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_8.png)
 
