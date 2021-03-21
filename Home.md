@@ -56,9 +56,9 @@
 
 **Конфигурация технических средств:** ПК с операционной системой Unix для обслуживания сервера, сервер PostgreSQL.
 
-**Конфигурация программных средств:** Двухуровневая.
+**Конфигурация программных средств:** Двухуровневая. Микросервисы реализованы на Python 3.9, База данных спроектирована по стандартам SQL в СУБД PostgreSQL.
 
-**Допустимые виды хранилищ и их размещение:** БД - postgreSQL, использование внутреннего хранилища программа для промежуточного кеширования и пр.
+**Допустимые виды хранилищ и их размещение:** БД - postgreSQL, использование внутреннего хранилища программы для промежуточного кеширования и пр.
 
 * A22 Автоматизация процесса А22
 
@@ -73,12 +73,11 @@
 Диаграмма UML Use Case
 ![p4](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
 
-**4.1 Идентификатор прецедента:** ???
+**4.1 Идентификатор прецедента:** A22
 
-**4.2 Название прецедента:** ???
+**4.2 Название прецедента:** Формирование отчета о закупке.
 
-**4.3 Контекст:** ???
-
+**4.3 Контекст:** Администрирование сервисов
 **4.4 Участники (actors) и цели (goals):**
 
 | Участник  | Категория  | Цель (goal) |
@@ -129,28 +128,28 @@
 
 ### 5. Описание структуры объекта [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате ERD (Class) [✋](https://github.com/stankin/design-part-2/wiki/LR-5)
 
-* **Описываемый объект:** <программа, модуль, сообщение, база данных...>
+* **Описываемый объект:** База Данных приложения
 
 * **Диаграмма UML Class:**
 ![p5](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
 
 ### 6. Описание алгоритма [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Sequence) [✋](https://github.com/stankin/design-part-2/wiki/LR-6)
 
-* **Описываемые процессы и потоки данных:** ???
+* **Описываемые процессы и потоки данных:** A22 Формирование отчета о закупке.
 
 * **Диаграмма UML Sequence:**
 ![p6](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
 
 ### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
 
-* **Описываемый объект:** <комплект поставки>
+* **Описываемый объект:** структура программных средств SCM-системы
 
 * **Диаграмма UML Component:**
 ![p7](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
 
 ### 8. Демонстрация реализации (личная страница)
 
-<ссылка или скриншоты>
+<скриншоты пользовательского интерфейса программы>
 
 ### 9. Подготовка к интерпретации построенных моделей
 
