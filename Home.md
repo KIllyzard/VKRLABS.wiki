@@ -64,7 +64,7 @@
 
 ![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_8.png)
 
-* A52 Автоматизация процесса А51
+* A52 Автоматизация процесса А52
 
 ![A52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_9.png)
 
