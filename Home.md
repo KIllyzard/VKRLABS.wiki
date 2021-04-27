@@ -150,12 +150,12 @@
 * **Диаграмма UML Sequence:**
 ![UML Sequence](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML%20Sequence1.png)
 
-### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
+### 7. Описание состава 
 
 * **Описываемый объект:** структура программных средств SCM-системы
 
 * **Диаграмма UML Component:**
-![p7](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
+![UML Component](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML%20Component.png)
 
 ### 8. Демонстрация реализации (личная страница)
 
