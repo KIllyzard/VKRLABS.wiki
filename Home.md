@@ -159,11 +159,11 @@
 
 ### 8. Демонстрация реализации (личная страница)
 
-(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/1.png)
-(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/2.png)
-(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/3.png)
-(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/4.png)
-(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/5.png)
+[1](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/1.png)
+[2](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/2.png)
+[3](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/3.png)
+[4](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/4.png)
+[5](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/5.png)
 
 ### 9. Подготовка к интерпретации построенных моделей
 
