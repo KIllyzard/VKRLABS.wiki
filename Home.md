@@ -2,8 +2,7 @@
 
 ## Кадосин Антон Алексеевич, ИДБ-17-07
 
-### 1. Определение требований к модели [✋](https://github.com/stankin/design-part-2/wiki/LR-1)
-
+### 1. Определение требований к модели
 **Тема ВКР:** Разработка программного средства для управления цепями
 поставок
 
@@ -11,7 +10,7 @@
 
 **Предмет исследований:** программные средства для управления цепями поставок
 
-**Процессы верхнего уровня:** [✋](https://github.com/stankin/design-part-2/wiki/sem1)
+**Процессы верхнего уровня:** 
 * **А1** Управлять индивидуальными закупками
 * **А2** Администрировать сервисы
 * **А3** Управлять заказами
@@ -68,7 +67,9 @@
 
 ![A52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_9.png)
 
-### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
+### 4. Описание выбранного процесса
+
+(https://github.com/stankin/design-part-2/wiki/LR-4)
 
 Диаграмма UML Use Case
 ![UML](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML.png)
@@ -262,9 +263,11 @@
 **10.4 Определение числовых показателей и расчет трудозатрат на разработку программных средств:**
 
 Расчет сложности разработки методом FPA IFPUG:
+
 ![FPA](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/FPA.png)
 
 Расчет трудозатрат на разработку «с нуля» методом COCOMO II:
+
 ![COCOMO](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/COCOMO.png)
 
 **ВЫВОДЫ**
