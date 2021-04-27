@@ -148,7 +148,7 @@
 * **Описываемые процессы и потоки данных:** A22 Формирование отчета о закупке.
 
 * **Диаграмма UML Sequence:**
-![UML Sequence](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML%20Sequence.png)
+![UML Sequence](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML%20Sequence1.png)
 
 ### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
 
