@@ -159,7 +159,11 @@
 
 ### 8. Демонстрация реализации (личная страница)
 
-<скриншоты пользовательского интерфейса программы>
+(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/1.png)
+(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/2.png)
+(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/3.png)
+(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/4.png)
+(https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/5.png)
 
 ### 9. Подготовка к интерпретации построенных моделей
 
