@@ -25,30 +25,30 @@
 
 * Диаграмма А0
 
-![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_1.png)
+![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/01_A0.png)
 
 * Диаграмма А1-А5
 
-![A1-4](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_2.png)
+![A1-4](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/02_A0.png)
 
 * Диаграмма А11-А13
 
-![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_3.png)
+![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/03_A1.png)
 
 * Диаграмма А21-А23
 
-![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_4.png)
+![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/04_A2.png)
 
 * Диаграмма А31-А33
 
-![A31-33](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_5.png)
+![A31-33](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/05_A3.png)
 
 * Диаграмма А41-А43
 
-![A41-43](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_6.png)
+![A41-43](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/06_A4.png)
 
 * Диаграмма А51-А53
-![A51-53](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_7.png)
+![A51-53](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/07_A5.png)
 
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD)
