@@ -37,7 +37,7 @@
 
 * Диаграмма А21-А23
 
-![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH2/04_A2.png)
+![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH2/A2.png)
 
 * Диаграмма А31-А33
 
