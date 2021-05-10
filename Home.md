@@ -25,7 +25,7 @@
 
 * Диаграмма А0
 
-![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/01_A0.png)
+![A-0](https://github.com/KIllyzard/VKRLABS/blob/main/DRH2/01_A0.png)
 
 * Диаграмма А1-А5
 
@@ -33,11 +33,11 @@
 
 * Диаграмма А11-А13
 
-![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/03_A1.png)
+![A11-13](https://github.com/KIllyzard/VKRLABS/blob/main/DRH2/03_A1.png)
 
 * Диаграмма А21-А23
 
-![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/04_A2.png)
+![A21-23](https://github.com/KIllyzard/VKRLABS/blob/main/DRH2/04_A2.png)
 
 * Диаграмма А31-А33
 
