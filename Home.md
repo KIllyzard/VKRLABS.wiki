@@ -61,11 +61,11 @@
 
 * A22 Автоматизация процесса А22
 
-![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_8.png)
+![A21](https://github.com/KIllyzard/VKRLABS/blob/main/DRH3/11.png)
 
 * A52 Автоматизация процесса А52
 
-![A52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Screenshot_9.png)
+![A52](https://github.com/KIllyzard/VKRLABS/blob/main/DRH3/12.png)
 
 ### 4. Описание выбранного процесса
 
