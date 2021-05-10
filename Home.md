@@ -157,7 +157,7 @@
 * **Описываемый объект:** структура программных средств SCM-системы
 
 * **Диаграмма UML Component:**
-![UML Component](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML%20Component1.png)
+![UML Component](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/ds.png)
 
 ### 8. Демонстрация реализации (личная страница)
 
