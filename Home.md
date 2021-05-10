@@ -72,7 +72,7 @@
 (https://github.com/stankin/design-part-2/wiki/LR-4)
 
 Диаграмма UML Use Case
-![UML](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/UML.png)
+![UML](https://github.com/KIllyzard/VKRLABS/blob/main/DRH1/Blank%20diagram.png)
 **4.1 Идентификатор прецедента:** A22
 
 **4.2 Название прецедента:** Формирование отчета о закупке.
